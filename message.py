@@ -1,5 +1,5 @@
 def pickup_notice(member_id: str) -> str:
-    return "Your order is ready at the Willow Street pickup desk."
+    return f"Your order is ready at the Willow Street pickup desk. Member: {member_id}."
 
 
 if __name__ == "__main__":
